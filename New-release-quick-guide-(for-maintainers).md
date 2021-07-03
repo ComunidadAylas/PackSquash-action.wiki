@@ -5,7 +5,7 @@
 These steps are based on the corresponding [GitHub documentation](https://docs.github.com/en/actions/creating-actions/about-actions#using-tags-for-release-management).
 
 1. Push commits to an unprotected branch.
-2. When the release is ready, update the existing major version tag, if applicable (in this case, `v1`):
+2. When the release is ready, update the existing major version tag, if applicable (in this case, `v1`), by running the following commands on your machine:
 
 ```console
 $ git tag -f v1 <commit hash>
@@ -13,7 +13,8 @@ $ git push origin v1
 ```
 
 3. Get your commits merged on a protected branch (for example, `release/v1`) via a PR.
-4. Create a GitHub release with the changelog and the full version, including patch and minor numbers, **on** the protected branch. The relevant fields should look like this: ![Release page fields preview](https://i.imgur.com/ePfX38X.png)
+4. Create a GitHub release with the changelog and the full version, including patch and minor numbers, **on** the protected branch. The relevant fields should look like this:
+![Release page fields preview](https://i.imgur.com/ePfX38X.png)
 
 ### To test the release before it gets merged
 
