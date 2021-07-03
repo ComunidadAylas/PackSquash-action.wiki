@@ -14,6 +14,7 @@ $ git push origin v1
 
 3. Get your commits merged on a protected branch (for example, `release/v1`) via a PR.
 4. Create a GitHub release with the changelog and the full version, including patch and minor numbers, **on** the protected branch. The relevant fields should look like this:
+
 ![Release page fields preview](https://i.imgur.com/ePfX38X.png)
 
 ### To test the release before it gets merged
