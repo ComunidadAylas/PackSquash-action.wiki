@@ -9,7 +9,7 @@ These steps are based on the corresponding [GitHub documentation](https://docs.g
 
 ```console
 $ git tag -f v1 <commit hash>
-$ git push origin v1
+$ git push --force origin v1
 ```
 
 3. Get your commits merged on a protected branch (for example, `release/v1`) via a PR.
