@@ -1,4 +1,4 @@
-#### This guide is intended for repository maintainers and not for end users. If you do not plan on contributing to this repository, feel free to ignore this.
+#### This guide is intended for repository maintainers and not for end users. If you do not plan on contributing to this repository, feel free to ignore it.
 
 ### Steps for a new release
 
