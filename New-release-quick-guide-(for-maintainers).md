@@ -16,12 +16,3 @@ $ git push --force origin v1
 4. Create a GitHub release with the changelog and the full version, including patch and minor numbers, **on** the protected branch. The relevant fields should look like this:
 
 ![Release page fields preview](https://i.imgur.com/ePfX38X.png)
-
-### To test the release before it gets merged
-
-Make your workflow file point to your unprotected branch instead, like this:
-
-```yaml
-steps:
-    - uses: ComunidadAylas/PackSquash-action@master
-```
